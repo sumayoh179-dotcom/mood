@@ -1,0 +1,25 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Emotion Mirror</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Emotion Mirror</h1>
+  <select id="mood">
+    <option value="happy">😊 Happy</option>
+    <option value="sad">😢 Sad</option>
+    <option value="anxious">😬 Anxious</option>
+    <option value="calm">😌 Calm</option>
+    <option value="angry">😡 Angry</option>
+  </select>
+  <button onclick="reflectMood()">Reflect</button>
+  <div id="mirror">
+    <div id="emoji"></div>
+    <p id="affirmation"></p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

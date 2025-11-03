@@ -1,0 +1,19 @@
+/* style.css */
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 2rem;
+  transition: background 0.5s ease;
+}
+#mirror {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 10px;
+}
+#emoji {
+  font-size: 5rem;
+}
+#affirmation {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
